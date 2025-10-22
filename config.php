@@ -7,8 +7,8 @@ define('APP_NAME', 'Hazard Studio Booking');
 define('APP_URL', 'http://localhost/hazard_studio');
 session_name('hazard_raw_sid');
 // Paystack
-define('PAYSTACK_PUBLIC_KEY', 'sk_test_1f37647f9852df26be59f981bc10a13cd6582af2'); 
-define('PAYSTACK_SECRET_KEY', 'sk_test_1f37647f9852df26be59f981bc10a13cd6582af2'); 
+define('PAYSTACK_PUBLIC_KEY', 'PAYSTACK_PUBLIC_KEY_HERE'); 
+define('PAYSTACK_SECRET_KEY', 'PAYSTACK_SECRET_KEY_HERE'); 
 
 
 session_start();
